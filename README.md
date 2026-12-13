@@ -32,4 +32,3 @@ Run the tests with `pip install pytest` and then `pytest`.
 
 History is lost when the session ends, and trimming counts characters, not tokens.
 
-Built with help from Claude, an AI model.
